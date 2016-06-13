@@ -4,3 +4,5 @@
 # Профилирование
 python -m cProfile -s time mate1move.py 
 (удалить цикл из кода)
+
+Больше инструментов для профилирования: https://habrahabr.ru/company/mailru/blog/202832/
